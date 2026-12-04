@@ -1,55 +1,42 @@
 <div align="center">
-  <h1>💳 Digital Wallet Application</h1>
-  <p><strong>A safe, simulated wallet concept for practicing account, balance, and transaction flows with fictional data.</strong></p>
-  <p><img src="https://img.shields.io/badge/Status-Planned-f59e0b?style=for-the-badge" alt="Status: Planned" /> <img src="https://img.shields.io/badge/Project-Learning%20Build-7c3aed?style=for-the-badge" alt="Learning project" /></p>
+  <h1>💳 Mint — Digital Wallet</h1>
+  <p><strong>A polished wallet dashboard for exploring balances and transactions with fictional demo money.</strong></p>
+  <p><img src="https://img.shields.io/badge/Status-Front--end%20MVP-13b88a?style=for-the-badge" alt="Status: Front-end MVP"> <img src="https://img.shields.io/badge/HTML-CSS-JavaScript-253858?style=for-the-badge" alt="HTML, CSS, and JavaScript"></p>
 </div>
 
-> 🚧 **Status: Planned.** This repository currently documents the project brief; application code has not started yet. The proposed stack may change as the project is built.
+## ✨ What it can do
 
-## 🧭 Project overview
+- View a demo balance and incoming/outgoing totals
+- Add simulated funds or record a pretend purchase
+- Filter the activity list by money in or out
+- Export the activity list as CSV
+- Save demo changes in browser `localStorage` and restore the seed data
+- Adapt the dashboard for mobile screens
 
-A safe, simulated wallet concept for practicing account, balance, and transaction flows with fictional data. This is a portfolio demo only. It will use fictional accounts and balances and will not process real money or connect to payment services.
+## 🧱 Tech stack
 
-## ✨ Planned features
-
-- View a demo balance and recent activity
-- Record simulated deposits and spending
-- Browse and filter a transaction history
-- Show clear empty, success, and validation states
-
-## 🧱 Proposed tech stack
-
-| Area | Planned tools | Purpose |
-|---|---|---|
-| Front end | HTML · CSS · JavaScript · Bootstrap | Build a responsive, accessible interface |
-| Back end | Node.js · Express | Add application routes and business logic |
-| Database | MongoDB | Store demo records during the learning build |
-| Version control | Git · GitHub | Track progress and document changes |
-
-## 🎯 Learning goals
-
-Practice form validation, transaction records, API design, and a responsive dashboard.
-
-## 🗺️ Build roadmap
-
-- [ ] Confirm requirements and sketch the main screens
-- [ ] Build the responsive front-end experience
-- [ ] Add the server routes and data storage
-- [ ] Add validation, loading, empty, and error states
-- [ ] Add setup instructions and screenshots after implementation
-
-## 📸 Screenshots
-
-Screenshots will be added after the interface exists.
+| Tool | Use |
+|---|---|
+| HTML | Accessible page structure and forms |
+| CSS | Responsive dashboard styling |
+| JavaScript | Wallet rules, activity rendering, CSV export |
+| `localStorage` | Keep this browser’s demo state between visits |
 
 ## ▶️ Run locally
 
-Not available yet: this repository contains the plan only. Local setup steps will be added when implementation begins.
+1. Clone or download this repository.
+2. Open `index.html` in a modern browser.
+3. Try adding demo funds, recording a purchase, filtering activity, or exporting CSV.
 
-## 🔎 Project note
+No package install or build step is required.
 
-This is a portfolio demo only. It will use fictional accounts and balances and will not process real money or connect to payment services.
+## 🔐 Demo limits
 
----
+This is a front-end learning MVP. It does not connect to a bank, accept card details, transfer real money, or provide account security. All balances are fictional and stored only in the current browser. Do not enter real financial information.
 
-<div align="center"><sub>Built as a full-stack web development learning project.</sub></div>
+## 🗺️ Next learning steps
+
+- Add a Node.js and Express API
+- Replace browser-only storage with a database
+- Add input validation and automated checks
+- Add screenshots after the interface is deployed

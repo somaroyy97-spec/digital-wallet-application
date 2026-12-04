@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="A fictional, local-only digital wallet learning project.">
+  <title>Mint — Digital Wallet</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="Mint wallet home"><span class="brand-mark">m</span><span>mint<span class="brand-dot">.</span></span></a>
+      <p class="nav-label">WORKSPACE</p>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#overview"><span>◫</span> Overview</a>
+        <a class="nav-link" href="#activity"><span>↕</span> Activity</a>
+        <a class="nav-link" href="#quick-action"><span>＋</span> Quick action</a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="demo-note"><span class="demo-icon">✦</span><strong>Learning demo</strong><p>Every balance and transaction here is fictional.</p></div>
+      <button class="reset-link" id="reset-demo" type="button">↻ &nbsp; Reset demo data</button>
+      <div class="user-mini"><div class="avatar">SK</div><div><strong>Sumana Khan</strong><span>Personal wallet</span></div><span class="more">•••</span></div>
+    </aside>
+
+    <main id="overview" class="main-content">
+      <header class="topbar"><div class="crumb">Workspace <span>/</span> Overview</div><div class="top-actions"><span class="today" id="today-label"></span><button class="icon-button" type="button" aria-label="Notifications">♧<i></i></button><div class="avatar small">SK</div></div></header>
+      <section class="welcome-row"><div><p class="eyebrow">MONDAY, YOUR MONEY LOOKS GOOD</p><h1>Good morning, Sumana <span>✦</span></h1><p class="subheading">A clear view of your demo wallet and recent activity.</p></div><button class="button button-light" id="export-csv" type="button"><span>↧</span> Export activity</button></section>
+
+      <section class="balance-card" aria-labelledby="balance-title">
+        <div class="balance-orb orb-one"></div><div class="balance-orb orb-two"></div>
+        <div class="balance-copy"><div class="balance-heading"><span id="balance-title">TOTAL WALLET BALANCE</span><span class="live-pill"><i></i> Demo wallet</span></div><div class="balance-amount" id="balance">₹23,830.00</div><p class="balance-caption">This is simulated money for a learning project.</p></div>
+        <div class="balance-bottom"><div><span class="wallet-label">WALLET ID</span><strong>•••• &nbsp;•••• &nbsp;•••• &nbsp;0428</strong></div><button class="button button-white" type="button" id="add-funds-shortcut">＋ Add demo funds</button></div>
+      </section>
+
+      <section class="stats-grid" aria-label="Wallet summary">
+        <article class="stat-card"><div class="stat-top"><span>Money in</span><span class="stat-icon green">↙</span></div><strong id="income-total">₹10,000</strong><span class="stat-foot"><b>↑</b> Demo deposits</span></article>
+        <article class="stat-card"><div class="stat-top"><span>Money out</span><span class="stat-icon coral">↗</span></div><strong id="spending-total">₹1,170</strong><span class="stat-foot">Simulated spending</span></article>
+        <article class="stat-card"><div class="stat-top"><span>Transactions</span><span class="stat-icon purple">⇄</span></div><strong id="transaction-count">5</strong><span class="stat-foot">In this demo wallet</span></article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel transactions-panel" id="activity">
+          <div class="panel-heading"><div><p class="eyebrow">YOUR WALLET</p><h2>Recent activity</h2></div><div class="filters" role="group" aria-label="Filter activity"><button class="filter active" data-filter="all" type="button">All</button><button class="filter" data-filter="credit" type="button">In</button><button class="filter" data-filter="debit" type="button">Out</button></div></div>
+          <div class="table-head"><span>TRANSACTION</span><span>DATE</span><span>AMOUNT</span></div>
+          <div id="transaction-list" class="transaction-list" aria-live="polite"></div>
+          <div class="empty-state hidden" id="empty-state"><span>◌</span><strong>No transactions here yet</strong><p>Add a demo deposit or spend to get started.</p></div>
+          <p class="panel-foot">Showing the latest demo activity</p>
+        </article>
+
+        <article class="panel action-panel" id="quick-action">
+          <div class="panel-heading"><div><p class="eyebrow">QUICK ACTION</p><h2>Move demo money</h2></div><span class="sparkle">✦</span></div>
+          <p class="form-intro">Add simulated funds or record a pretend purchase.</p>
+          <form id="transaction-form">
+            <label for="transaction-type">Action</label><div class="segmented"><label><input type="radio" name="type" value="credit" checked><span>＋ Add funds</span></label><label><input type="radio" name="type" value="debit"><span>− Spend</span></label></div>
+            <label for="amount">Amount</label><div class="amount-input"><span>₹</span><input id="amount" name="amount" type="number" min="1" max="1000000" step="0.01" placeholder="0.00" required></div>
+            <label for="category">Category</label><select id="category" name="category"><option>Personal</option><option>Food & drink</option><option>Transport</option><option>Shopping</option><option>Education</option><option>Other</option></select>
+            <label for="note">Note <span class="optional">OPTIONAL</span></label><input id="note" name="note" type="text" maxlength="48" placeholder="e.g. Books for class">
+            <button class="button button-primary full-width" type="submit">Confirm demo transaction <span>→</span></button>
+            <p class="form-disclaimer">No bank, card, or payment service is connected.</p>
+          </form>
+        </article>
+      </section>
+      <footer class="page-footer"><span>Mint Wallet · Front-end learning project</span><span>Fictional data only <i>•</i> No real payments</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
